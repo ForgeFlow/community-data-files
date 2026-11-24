@@ -32,8 +32,8 @@ European NACE partner categories
 
 |badge1| |badge2| |badge3| |badge4| |badge5|
 
-This module imports the NACE rev. 2 classification categories as partner
-categories in 23 languages, courtesy of the EU.
+This module imports the NACE Rev. 2.1 classification categories as
+partner categories in 23 languages, courtesy of the EU.
 
 The *Statistical Classification of Economic Activities in the European
 Community* commonly referred to as NACE, is a European industry standard
@@ -60,7 +60,7 @@ form.
 Obtaining updated data
 ----------------------
 
-The data is imported from the new NACE Rev. 2 classification, which is
+The data is imported from the new NACE Rev. 2.1 classification, which is
 hosted in ShowVoc. This is a new platform that replaces the old Eurostat
 RAMON service and uses SPARQL to retrieve the data.
 
@@ -98,18 +98,18 @@ Authors
 Contributors
 ------------
 
--  Lionel Sausin (Numérigraphe) <ls@numerigraphe.com>
--  Sistheo
--  data files courtesy of the European Union
--  Souheil Bejaoui <souheil.bejaoui@acsone.eu>
--  `Tecnativa <https://www.tecnativa.com>`__:
+- Lionel Sausin (Numérigraphe) <ls@numerigraphe.com>
+- Sistheo
+- data files courtesy of the European Union
+- Souheil Bejaoui <souheil.bejaoui@acsone.eu>
+- `Tecnativa <https://www.tecnativa.com>`__:
 
-   -  Jairo Llopis
-   -  Ernesto Tejeda
+  - Jairo Llopis
+  - Ernesto Tejeda
 
--  Abraham Anes <abrahamanes@gmail.com>
--  Eduardo López (`Moduon <https://www.moduon.es/>`__)
--  Bert Van Groenendael (`Dynapps <https://www.dynapps.eu/>`__)
+- Abraham Anes <abrahamanes@gmail.com>
+- Eduardo López (`Moduon <https://www.moduon.es/>`__)
+- Bert Van Groenendael (`Dynapps <https://www.dynapps.eu/>`__)
 
 Maintainers
 -----------

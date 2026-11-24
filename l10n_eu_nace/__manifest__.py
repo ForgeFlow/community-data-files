@@ -17,5 +17,7 @@
     "maintainers": ["rafaelbn", "yajo", "edlopen"],
     "depends": ["partner_industry_secondary"],
     "installable": True,
+    "post_init_hook": "post_init_hook",
+    "oca_data_manual": ["data/nace2.1.csv"],
     "license": "AGPL-3",
 }
